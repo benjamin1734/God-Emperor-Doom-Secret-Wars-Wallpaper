@@ -1,0 +1,167 @@
+{
+  "PropertyListener": "SucrosePropertyListener('{0}', {1});",
+  "PropertyList": {
+    "ui_fps": {
+      "text": "FPS sınırı",
+      "type": "dropdown",
+      "value": 0,
+      "items": [
+        "30 FPS",
+        "60 FPS",
+        "90 FPS",
+        "120 FPS",
+        "144 FPS",
+        "165 FPS",
+        "180 FPS",
+        "240 FPS",
+        "300 FPS",
+        "360 FPS",
+        "24 FPS",
+        "25 FPS",
+        "48 FPS",
+        "50 FPS",
+        "72 FPS",
+        "75 FPS",
+        "100 FPS",
+        "200 FPS",
+        "280 FPS",
+        "480 FPS",
+        "500 FPS",
+        "540 FPS",
+        "600 FPS",
+        "Otomatik (monitör / WebView)",
+        "Özel FPS sınırı"
+      ]
+    },
+    "ui_custom_fps": {
+      "text": "Özel FPS (Özel mod seçiliyken)",
+      "type": "slider",
+      "min": 15,
+      "max": 1000,
+      "step": 1,
+      "value": 180
+    },
+    "ui_effects": {
+      "text": "Atmosfer efektleri",
+      "type": "slider",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "value": 65
+    },
+    "ui_speed": {
+      "text": "Efekt hızı (%)",
+      "type": "slider",
+      "min": 25,
+      "max": 250,
+      "step": 5,
+      "value": 100
+    },
+    "ui_cape": {
+      "text": "Pelerin hareketi",
+      "type": "checkbox",
+      "value": true
+    },
+    "ui_cape_strength": {
+      "text": "Pelerin dalgalanma gücü (%)",
+      "type": "slider",
+      "min": 0,
+      "max": 100,
+      "step": 25,
+      "value": 75
+    },
+    "ui_eyes": {
+      "text": "Göz parlaması",
+      "type": "checkbox",
+      "value": true
+    },
+    "ui_eye_strength": {
+      "text": "Göz ışığı gücü",
+      "type": "slider",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "value": 85
+    },
+    "ui_gestures": {
+      "text": "Parmak sıkma / yumruk hareketleri",
+      "type": "checkbox",
+      "value": true
+    },
+    "ui_gesture_interval": {
+      "text": "Hareket aralığı (saniye)",
+      "type": "slider",
+      "min": 15,
+      "max": 180,
+      "step": 5,
+      "value": 45
+    },
+    "ui_countdown": {
+      "text": "Geri sayım",
+      "type": "checkbox",
+      "value": true
+    },
+    "ui_target_hour": {
+      "text": "Hedef saat",
+      "type": "dropdown",
+      "value": 0,
+      "items": [
+        "08:00",
+        "20:00"
+      ]
+    },
+    "ui_tick_enabled": {
+      "text": "Sayaç sesi",
+      "type": "checkbox",
+      "value": true
+    },
+    "ui_tick_file": {
+      "text": "Sayaç sesi seç / ekle",
+      "type": "filedropdown",
+      "value": "Doomsday Clock - orijinal teaser.wav",
+      "desc": "Kısa sayaç sesleri",
+      "title": "Sayaç sesi seç",
+      "folder": "assets/ticks",
+      "filter": "*.mp3|*.wav|*.ogg|*.m4a|*.flac|*.aac"
+    },
+    "ui_tick_volume": {
+      "text": "Sayaç ses seviyesi",
+      "type": "slider",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "value": 37
+    },
+    "ui_music_enabled": {
+      "text": "Müzik",
+      "type": "checkbox",
+      "value": true
+    },
+    "ui_music_mode": {
+      "text": "Müzik çalma modu",
+      "type": "dropdown",
+      "value": 0,
+      "items": [
+        "Tek şarkı (döngü)",
+        "Sırayla çal (tüm şarkılar)"
+      ]
+    },
+    "ui_music_file": {
+      "text": "Müzik seç / ekle (başlangıç şarkısı)",
+      "type": "filedropdown",
+      "value": "Back In Black.mp3",
+      "desc": "Ses dosyaları",
+      "title": "Arka plan müziği seç",
+      "folder": "assets/music",
+      "filter": "*.mp3|*.wav|*.ogg|*.m4a|*.flac|*.aac"
+    },
+    "ui_music_volume": {
+      "text": "Müzik ses seviyesi",
+      "type": "slider",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "value": 20
+    }
+  }
+}

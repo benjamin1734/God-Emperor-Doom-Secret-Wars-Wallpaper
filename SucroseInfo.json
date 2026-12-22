@@ -1,0 +1,26 @@
+{
+  "AppVersion": "1.0.0.0",
+  "Version": "1.8.0.0",
+  "Title": "Avengers: Secret Wars — God Emperor Doom v1.8",
+  "Thumbnail": "thumbnail.jpg",
+  "Preview": "preview.gif",
+  "Description": "2560×1600, independent joint-driven hand and seamless cape motion, live countdown, five-track playlist.",
+  "Author": "Personal fan wallpaper",
+  "License": "CREDITS.txt",
+  "Contact": "https://example.com",
+  "Type": 2,
+  "Source": "index.html",
+  "Tags": [
+    "Marvel",
+    "Avengers",
+    "Countdown",
+    "God Emperor Doom"
+  ],
+  "Arguments": "",
+  "Localization": {
+    "TR": {
+      "Title": "Avengers: Secret Wars — God Emperor Doom v1.8",
+      "Description": "2560×1600, bağımsız eklemli parmak ve pelerin animasyonları, gerçek zamanlı sayaç, beş şarkılık liste."
+    }
+  }
+}

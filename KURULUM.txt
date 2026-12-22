@@ -1,0 +1,33 @@
+AVENGERS: SECRET WARS — GOD EMPEROR DOOM v1.8
+
+1. ZIP dosyasını çıkarmadan Sucrose Library ekranına sürükleyip bırakın.
+2. v1.8 sürümüne sağ tıklayıp Kullan'ı seçin. Eski v1.7 duvar kâğıdının etkin olmadığından emin olun.
+3. Sağ tıklayıp Özelleştir'i açın. Ayarlar masaüstünün üstünde gösterilmez.
+
+v1.8 — BAĞIMSIZ EL VE PELERİN ANİMASYONLARI
+- Kolçaktaki elin parmakları birbirinden farklı zamanlarda, ayrı eklemlerinden bükülür. Parmak uçları avuca doğru katlanır; başparmak kavrama hareketine katılır. Eklem plakalarının yuvarlaklığı ve gölgesi kıvrılmaya göre değişir. El ve bilek sabit kalır.
+- İki animasyon: yumruk sıkıp gevşetme ve farklı parmakların sırayla kıpırdaması. 30 FPS, 7 saniye, yalnızca 140×146 piksel el alanı. 2.5D tek görsel animasyonudur; gerçek 3D model değildir.
+- Pelerin ve el tamamen bağımsızdır. Pelerin katmanında el alanı fiziksel olarak kesilmiştir. Birleşik videolar kaldırıldı; el başlayınca veya bitince pelerin durmaz, kaynak değiştirmez, başa sarmaz.
+- Pelerin 30 FPS / 8 saniye; periyodik, nötr konuma yumuşak dönüş, sabit merdiven ve kumaş dış sınırları. Pelerin güç seviyeleri korunmuştur.
+- İlk hareket yaklaşık 3,5 saniye sonra başlar. Sonraki hareketler 15–180 saniye aralığı ayarına göre rastgele zamanlanır.
+- Durdur/devam et, en son animasyon karesini korur; pelerin ve el birlikte kaldıkları yerden devam eder.
+- Tam vücut/bacak animasyonu yoktur.
+
+v1.4 — PERFORMANS VE PELERİN DÜZELTMESİ
+- Atmosfer ve pelerin için Canvas/WebGL çizimi ve sürekli JavaScript kare döngüsü tamamen kaldırıldı.
+- Atmosfer %0: 0 parçacık. %1: 1 küçük parçacık. %100: en fazla 24 küçük parçacık. Yalnızca donanım destekli tarayıcı bileşenleme animasyonuna uygun transform ve opacity kullanılır; tam ekran dinamik sis katmanı yoktur. Sahnedeki sabit sinematik atmosfer korunmuştur.
+- Pelerin artık eski statik ve hareketli kumaşın opaklıkla karıştırılmasına dayanmaz. Tek kaynaklı, kesintisiz kumaş deformasyonu önceden 30 FPS, 8 saniyelik döngü olarak hazırlanmıştır. Pelerin bölgesi opak görüntüyle değiştirilir; merdiven ve çevredeki mimari yer değiştirmez. Kumaşın kenarları sabit kalır.
+- Pelerin güç seviyeleri: 0 (kapalı), 25, 50, 75, 100. Her seviye ayrı gerçek dalgalanma amplitüdüne sahiptir; şeffaflıkla karıştırılmaz.
+- Efekt hızı %25–250 arasında değiştirilebilir. Pelerin 30 FPS kaynak animasyonudur ve seçilen hızda oynatılır; 180 Hz ayarında 180 ayrı video karesi üretmez.
+- FPS seçenekleri 30–360, diğer standart hızlar, otomatik ve 15–1000 özel sınırdır. Parçacık ve göz animasyonlarının örnekleme sınırı seçilen FPS'ye göre ayarlanır. Gerçek ekran FPS'si monitör, Sucrose WebView ve donanıma bağlıdır.
+- Pelerin ve göz ışığı bağımsız açılıp kapatılabilir.
+
+SES VE GERİ SAYIM
+- Sayaç: yukarıdan aşağı kayan rakamlar; 17 Aralık 2027 08:00 (UTC+03:00) veya ayarlanabilir 20:00.
+- Bilgisayar kapalıyken geçen süre yeniden açıldığında sistem saatinden hesaplanır.
+- Sayaç sesi: Avengers: Doomsday Steve Rogers teaser geri sayımından alınan iki kısa vuruş. Canlı yayındaki sesin birebir aynısı olduğu ayrıca doğrulanamadı.
+- Müzik: Back In Black varsayılan seçili. Kullanıcının gönderdiği dört yeni şarkı eklendi; ilk paketteki Avengers Theme kaldırıldı. Müzik ve sayaç sesi ayrı ayarlanabilir.
+- Özelleştir > Müzik çalma modu: Tek şarkı (döngü) seçilen müziği tekrar eder. Sırayla çal (tüm şarkılar) seçilen parçadan başlayıp listedeki beş şarkıyı döngü halinde sırayla oynatır. Sıra: Back In Black, The Avengers, The End Of The World - Avengers Doomsday, Avengers Endgame - Final Battle, All Caps.
+- Eklenen özel bir dosya seçilirse, o oturumda sıraya da eklenir. WebView yerel klasörü otomatik taramaz; eklenen diğer şarkıları bir kez seçmek gerekir.
+- Ses oynatımı WebView politikasına bağlıdır; gerekirse masaüstüne bir kez tıklayın.
+- Tümü yerel çalışır, internet gerekmez.

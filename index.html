@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Avengers: Secret Wars — God Emperor Doom</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wallpaper" aria-label="Avengers Secret Wars canlı masaüstü duvar kâğıdı">
+  <div id="scene-frame">
+    <img class="scene" id="throne-image" src="assets/throne.jpg" alt="" draggable="false">
+    <video id="cloth" class="cloth" muted loop playsinline preload="metadata" disablepictureinpicture aria-hidden="true" hidden></video>
+    <video id="gesture-video" class="gesture-video" muted playsinline preload="none" disablepictureinpicture aria-hidden="true" hidden></video>
+    <div class="eye eye-left" aria-hidden="true"></div>
+    <div class="eye eye-right" aria-hidden="true"></div>
+  </div>
+  <div id="dust" aria-hidden="true"></div>
+  <div class="vignette"></div>
+  <section class="countdown" aria-label="Avengers Secret Wars geri sayımı">
+    <div class="logo">
+      <img src="assets/secret-wars-logo.png" alt="Marvel Studios Avengers Secret Wars">
+    </div>
+    <div class="rule"><i></i></div>
+    <div id="timer" aria-label="Kalan süre">
+      <div class="unit days"><span class="digits" data-unit="days">000</span><span class="unit-label">GÜN</span></div>
+      <span class="separator" aria-hidden="true">:</span>
+      <div class="unit"><span class="digits" data-unit="hours">00</span><span class="unit-label">SAAT</span></div>
+      <span class="separator" aria-hidden="true">:</span>
+      <div class="unit"><span class="digits" data-unit="minutes">00</span><span class="unit-label">DAKİKA</span></div>
+      <span class="separator" aria-hidden="true">:</span>
+      <div class="unit"><span class="digits" data-unit="seconds">00</span><span class="unit-label">SANİYE</span></div>
+    </div>
+    <div class="rule lower"><i></i></div>
+    <div class="release" id="release-label">17 ARALIK 2027 · 08:00</div>
+    <div class="released" id="released" hidden>BEKLEYİŞ SONA ERDİ</div>
+  </section>
+  <audio id="music" src="assets/music/Back%20In%20Black.mp3" loop preload="metadata"></audio>
+</main>
+<script src="atmosphere.js"></script>
+<script src="gestures.js"></script>
+<script src="clock-audio.js"></script>
+<script src="music-player.js"></script>
+<script src="wallpaper.js"></script>
+</body>
+</html>
