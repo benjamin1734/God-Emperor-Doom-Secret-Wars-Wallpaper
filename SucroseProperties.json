@@ -4,7 +4,7 @@
     "ui_fps": {
       "text": "FPS sınırı",
       "type": "dropdown",
-      "value": 0,
+      "value": 1,
       "items": [
         "30 FPS",
         "60 FPS",
@@ -47,7 +47,7 @@
       "min": 0,
       "max": 100,
       "step": 1,
-      "value": 65
+      "value": 50
     },
     "ui_speed": {
       "text": "Efekt hızı (%)",
@@ -55,7 +55,7 @@
       "min": 25,
       "max": 250,
       "step": 5,
-      "value": 100
+      "value": 115
     },
     "ui_cape": {
       "text": "Pelerin hareketi",
@@ -68,7 +68,7 @@
       "min": 0,
       "max": 100,
       "step": 25,
-      "value": 75
+      "value": 100
     },
     "ui_eyes": {
       "text": "Göz parlaması",
@@ -81,7 +81,7 @@
       "min": 0,
       "max": 100,
       "step": 1,
-      "value": 85
+      "value": 100
     },
     "ui_gestures": {
       "text": "Parmak sıkma / yumruk hareketleri",
@@ -94,7 +94,7 @@
       "min": 15,
       "max": 180,
       "step": 5,
-      "value": 45
+      "value": 15
     },
     "ui_countdown": {
       "text": "Geri sayım",
@@ -130,7 +130,7 @@
       "min": 0,
       "max": 100,
       "step": 1,
-      "value": 37
+      "value": 45
     },
     "ui_music_enabled": {
       "text": "Müzik",
@@ -161,7 +161,7 @@
       "min": 0,
       "max": 100,
       "step": 1,
-      "value": 20
+      "value": 5
     }
   }
 }

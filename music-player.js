@@ -3,10 +3,10 @@
 (function(global){
  const TRACKS=Object.freeze([
   'Back In Black.mp3',
-  'The Avengers.mp3',
   'The End Of The World - Avengers Doomsday.mp3',
+  'All Caps.mp3',
   'Avengers Endgame - Final Battle.mp3',
-  'All Caps.mp3'
+  'The Avengers.mp3'
  ]);
  function valid(name){return typeof name==='string'&&name.length<240&&!/[\\/:<>|?*\x00-\x1f]/.test(name)&&/\.(mp3|wav|ogg|m4a|flac|aac)$/i.test(name);}
  function normalize(name){return valid(name)&&name!=='Avengers Theme.mp3'?name:TRACKS[0];}

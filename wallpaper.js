@@ -3,7 +3,7 @@
  const $=id=>document.getElementById(id),root=$('wallpaper'),audio=$('music');
  const FPS_MODES=[30,60,90,120,144,165,180,240,300,360,24,25,48,50,72,75,100,200,280,480,500,540,600,0,-1];
  const defaultTick='Doomsday Clock - orijinal teaser.wav';
- const defaults={music:true,musicVolume:20,musicFile:'Back In Black.mp3',musicMode:'single',tick:true,tickVolume:37,tickFile:defaultTick,effects:65,fps:30,customFps:180,cape:true,eyes:true,speed:100,capeStrength:75,eyeStrength:85,gestures:true,gestureInterval:45,countdown:true,targetHour:8};
+ const defaults={music:true,musicVolume:5,musicFile:'Back In Black.mp3',musicMode:'single',tick:true,tickVolume:45,tickFile:defaultTick,effects:50,fps:60,customFps:180,cape:true,eyes:true,speed:115,capeStrength:100,eyeStrength:100,gestures:true,gestureInterval:15,countdown:true,targetHour:8};
  const KEY='secret-wars-wallpaper-v17-native';
  let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch{}
  let prefs={...defaults,...saved};

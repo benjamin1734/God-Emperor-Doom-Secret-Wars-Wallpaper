@@ -1,11 +1,11 @@
 {
   "AppVersion": "1.0.0.0",
-  "Version": "1.9.0.0",
-  "Title": "Avengers: Secret Wars — God Emperor Doom v1.9",
+  "Version": "1.0.0.0",
+  "Title": "Avengers: Secret Wars — God Emperor Doom",
   "Thumbnail": "thumbnail.jpg",
   "Preview": "preview.gif",
-  "Description": "2560×1600, independent joint-driven hand and seamless cape motion, live countdown, five-track playlist. This wallpaper was designed and developed by benjamin17 (https://www.portfolio.warext.com/).",
-  "Author": "Benjamin17",
+  "Description": "Avengers Secret Wars Geri Sayım Sayacı",
+  "Author": "benjamin17: https://www.portfolio.warext.com/",
   "License": "CREDITS.txt",
   "Contact": "https://www.portfolio.warext.com/",
   "Type": 2,
@@ -19,8 +19,8 @@
   "Arguments": "",
   "Localization": {
     "TR": {
-      "Title": "Avengers: Secret Wars — God Emperor Doom v1.9",
-      "Description": "2560×1600, bağımsız eklemli parmak ve pelerin animasyonları, gerçek zamanlı sayaç, beş şarkılık liste. This wallpaper was designed and developed by benjamin17 (https://www.portfolio.warext.com/)."
+      "Title": "Avengers: Secret Wars — God Emperor Doom",
+      "Description": "Avengers Secret Wars Geri Sayım Sayacı"
     }
   }
 }

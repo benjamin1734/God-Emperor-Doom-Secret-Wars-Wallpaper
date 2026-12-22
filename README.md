@@ -1,9 +1,8 @@
-# Avengers: Secret Wars — God Emperor Doom (v1.9)
+# Avengers: Secret Wars — God Emperor Doom (v1)
 
-**Yazar:** Benjamin17  
-This wallpaper was designed and developed by [benjamin17](https://www.portfolio.warext.com/).
+**Yazar:** This wallpaper was designed and developed by [benjamin17](https://www.portfolio.warext.com/).
 
-**Sucrose Wallpaper Engine** için hazırlanmış, **2560×1600** çözünürlüklü, bağımsız eklem/pelerin animasyonlarına, gerçek zamanlı geri sayım sayacına ve 5 parçalık müzik oynatıcısına sahip etkileşimli canlı masaüstü duvar kâğıdı.
+Avengers Secret Wars Geri Sayım Sayacı — **Sucrose Wallpaper Engine** için hazırlanmış, **2560×1600** çözünürlüklü etkileşimli canlı masaüstü duvar kâğıdı.
 
 ![Önizleme](preview.gif)
 
@@ -27,10 +26,10 @@ This wallpaper was designed and developed by [benjamin17](https://www.portfolio.
   - `Tek şarkı (döngü)` veya `Sırayla çal (tüm şarkılar)` modu.
   - Varsayılan çalma listesi:
     1. `Back In Black.mp3`
-    2. `The Avengers.mp3`
-    3. `The End Of The World - Avengers Doomsday.mp3`
+    2. `The End Of The World - Avengers Doomsday.mp3`
+    3. `All Caps.mp3`
     4. `Avengers Endgame - Final Battle.mp3`
-    5. `All Caps.mp3`
+    5. `The Avengers.mp3`
 - **Tamamen Çevrimdışı:** İnternet bağlantısı gerektirmez; tüm görsel, video ve ses dosyaları yerel çalışır.
 
 ---
@@ -50,15 +49,15 @@ This wallpaper was designed and developed by [benjamin17](https://www.portfolio.
 
 | Ayar | Açıklama | Varsayılan |
 | :--- | :--- | :--- |
-| **FPS sınırı / Özel FPS** | `24`–`600` FPS, Otomatik veya `15`–`1000` özel sınır | `30 FPS` (`180` özel) |
-| **Atmosfer efektleri** | Parçacık yoğunluğu (`0%`–`100%`, maks. 24 parçacık) | `65%` |
-| **Efekt hızı** | Tüm efekt ve animasyonların oynatma hızı (`%25`–`%250`) | `100%` |
-| **Pelerin hareketi & gücü** | Pelerin animasyonunu aç/kapat ve seviye seç (`0`–`100%`) | Açık / `75%` |
-| **Göz parlaması & gücü** | Göz ışığı efektini aç/kapat ve parlaklığı ayarla | Açık / `85%` |
-| **Parmak sıkma / yumruk** | El hareketlerini aç/kapat ve aralık belirle (`15`–`180 sn`) | Açık / `45 sn` |
+| **FPS sınırı / Özel FPS** | `24`–`600` FPS, Otomatik veya `15`–`1000` özel sınır | `60 FPS` (`180` özel) |
+| **Atmosfer efektleri** | Parçacık yoğunluğu (`0%`–`100%`, maks. 24 parçacık) | `50%` |
+| **Efekt hızı** | Tüm efekt ve animasyonların oynatma hızı (`%25`–`%250`) | `115%` |
+| **Pelerin hareketi & gücü** | Pelerin animasyonunu aç/kapat ve seviye seç (`0`–`100%`) | Açık / `100%` |
+| **Göz parlaması & gücü** | Göz ışığı efektini aç/kapat ve parlaklığı ayarla | Açık / `100%` |
+| **Parmak sıkma / yumruk** | El hareketlerini aç/kapat ve aralık belirle (`15`–`180 sn`) | Açık / `15 sn` |
 | **Geri sayım & Hedef saat** | Sayacı aç/kapat, `08:00` veya `20:00` seç | Açık / `08:00` |
-| **Sayaç sesi & düzeyi** | Sayaç tik sesini aç/kapat, ses seç ve düzey ayarla | Açık / `37%` |
-| **Müzik, mod & düzey** | Tek şarkı / sıralı çalma, parça seçimi ve ses düzeyi | Açık / `20%` |
+| **Sayaç sesi & düzeyi** | Sayaç tik sesini aç/kapat, ses seç ve düzey ayarla | Açık / `45%` |
+| **Müzik, mod & düzey** | Tek şarkı / sıralı çalma, parça seçimi ve ses düzeyi | Açık / `5%` |
 
 ---
 
