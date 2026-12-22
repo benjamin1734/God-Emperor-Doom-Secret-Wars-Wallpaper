@@ -1,4 +1,7 @@
-# Avengers: Secret Wars — God Emperor Doom (v1.8)
+# Avengers: Secret Wars — God Emperor Doom (v1.9)
+
+**Yazar:** Benjamin17  
+This wallpaper was designed and developed by [benjamin17](https://www.portfolio.warext.com/).
 
 **Sucrose Wallpaper Engine** için hazırlanmış, **2560×1600** çözünürlüklü, bağımsız eklem/pelerin animasyonlarına, gerçek zamanlı geri sayım sayacına ve 5 parçalık müzik oynatıcısına sahip etkileşimli canlı masaüstü duvar kâğıdı.
 
@@ -36,7 +39,7 @@
 
 1. [Releases](../../releases) sayfasından `.zip` paketini indirin *(veya repoyu ZIP olarak indirip içerisindeki dosyaları kullanın)*.
 2. İndirdiğiniz **ZIP dosyasını çıkarmadan** doğrudan **Sucrose Wallpaper Engine** kütüphane (Library) ekranına sürükleyip bırakın.
-3. Duvar kâğıdına sağ tıklayıp **Kullan (Use)** seçeneğini seçin *(eski v1.7 sürümü kuruluysa devre dışı bırakın)*.
+3. Duvar kâğıdına sağ tıklayıp **Kullan (Use)** seçeneğini seçin *(eski sürümler kuruluysa devre dışı bırakın)*.
 4. Sağ tıklayıp **Özelleştir (Customize)** menüsünden FPS, atmosfer, pelerin, göz parlaması, el hareketi, geri sayım ve ses ayarlarını dilediğiniz gibi düzenleyin.
 
 > **Ses Notu:** Ses oynatımı WebView politikasına bağlı olarak ilk açılışta etkileşim gerektirebilir; ses gelmezse masaüstüne bir kez tıklamanız yeterlidir.
@@ -89,11 +92,15 @@
 
 ## Sürüm Geçmişi
 
+- **v1.9:** Yazar (`Benjamin17`) ve portföy bağlantısı bilgileri eklendi; `SucroseInfo.json` iletişim ve meta verileri güncellendi.
 - **v1.8:** Bağımsız el ve pelerin katmanları ayrıldı; 2.5D ayrı eklem parmak/yumruk animasyonları eklendi, durdur/devam et kare koruması sağlandı.
 - **v1.4:** Canvas/WebGL ve sürekli JS döngüsü kaldırıldı; saf donanım destekli compositor parçacıkları ve 4 seviyeli kesintisiz tek kaynaklı pelerin videolarına geçildi.
 
 ---
 
-## Telif ve Kaynak Bildirimi (`CREDITS.txt`)
+## Yazar, Telif ve Kaynak Bildirimi (`CREDITS.txt`)
+
+**Yazar:** Benjamin17  
+This wallpaper was designed and developed by [benjamin17](https://www.portfolio.warext.com/).
 
 Bu çalışma **kişisel kullanım için hazırlanmış bir hayran duvar kâğıdıdır**; Marvel veya Disney tarafından yayımlanmış resmî bir ürün değildir. Film, logo, karakter ve müzik hakları ilgili hak sahiplerine aittir. Ayrıntılı kaynak bilgileri için [CREDITS.txt](CREDITS.txt) dosyasına bakabilirsiniz.
