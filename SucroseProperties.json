@@ -118,8 +118,8 @@
     "ui_tick_file": {
       "text": "Sayaç sesi seç / ekle",
       "type": "filedropdown",
-      "value": "Doomsday Clock - orijinal teaser.wav",
-      "desc": "Kısa sayaç sesleri",
+      "value": "iron-man-hammer-hit-sound.mp3",
+      "desc": "Kısa sayaç sesleri; varsayılan çekiç vuruşu",
       "title": "Sayaç sesi seç",
       "folder": "assets/ticks",
       "filter": "*.mp3|*.wav|*.ogg|*.m4a|*.flac|*.aac"

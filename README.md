@@ -1,4 +1,4 @@
-# Avengers: Secret Wars — God Emperor Doom (v2)
+# Avengers: Secret Wars — God Emperor Doom (v3)
 
 **Yazar:** This wallpaper was designed and developed by [benjamin17](https://www.portfolio.warext.com/).
 
@@ -21,7 +21,7 @@ Avengers Secret Wars Geri Sayım Sayacı — **Sucrose Wallpaper Engine** için 
 - **Gerçek Zamanlı Geri Sayım ve Sayaç Sesi:**
   - **17 Aralık 2027** (`08:00` veya `20:00` UTC+03:00) hedefine göre yukarıdan aşağı kayan rakam animasyonlu geri sayım.
   - Bilgisayar kapalıyken geçen süreyi sistem saatinden otomatik hesaplar.
-  - Saniye sınırlarında çalan `Doomsday Clock - orijinal teaser.wav` (alternatif `Mekanik saat.wav` veya kendi ekleyeceğiniz özel sesler; WebView2 yerel dosya kısıtlamalarına karşı gömülü PCM desteğiyle).
+  - Saniye sınırlarında çalan, kullanıcı tarafından sağlanan `iron-man-hammer-hit-sound.mp3` varsayılan vuruşu; diğer sayaç sesleri Özelleştir menüsünden seçilebilir.
 - **5 Parçalık Yerleşik Müzik Oynatıcı:**
   - `Tek şarkı (döngü)` veya `Sırayla çal (tüm şarkılar)` modu.
   - Varsayılan çalma listesi:
@@ -91,6 +91,7 @@ Avengers Secret Wars Geri Sayım Sayacı — **Sucrose Wallpaper Engine** için 
 
 ## Sürüm Geçmişi
 
+- **v3:** Kullanıcının sağladığı Iron Man çekiç vuruşu sayaç sesinin varsayılanı yapıldı.
 - **v2:** Masaüstünde Ctrl+A ile WebView duvar kâğıdı içeriğinin seçilmesi engellendi.
 - **v1.9:** Yazar (`Benjamin17`) ve portföy bağlantısı bilgileri eklendi; `SucroseInfo.json` iletişim ve meta verileri güncellendi.
 - **v1.8:** Bağımsız el ve pelerin katmanları ayrıldı; 2.5D ayrı eklem parmak/yumruk animasyonları eklendi, durdur/devam et kare koruması sağlandı.

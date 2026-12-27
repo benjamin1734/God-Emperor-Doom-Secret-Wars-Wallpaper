@@ -2,11 +2,12 @@
 (()=>{
  const $=id=>document.getElementById(id),root=$('wallpaper'),audio=$('music');
  const FPS_MODES=[30,60,90,120,144,165,180,240,300,360,24,25,48,50,72,75,100,200,280,480,500,540,600,0,-1];
- const defaultTick='Doomsday Clock - orijinal teaser.wav';
+ const defaultTick='iron-man-hammer-hit-sound.mp3',legacyDefaultTick='Doomsday Clock - orijinal teaser.wav';
  const defaults={music:true,musicVolume:5,musicFile:'Back In Black.mp3',musicMode:'single',tick:true,tickVolume:45,tickFile:defaultTick,effects:50,fps:60,customFps:180,cape:true,eyes:true,speed:115,capeStrength:100,eyeStrength:100,gestures:true,gestureInterval:15,countdown:true,targetHour:8};
  const KEY='secret-wars-wallpaper-v17-native';
  let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch{}
  let prefs={...defaults,...saved};
+ if(!saved.tickFile||saved.tickFile===legacyDefaultTick)prefs.tickFile=defaultTick;
  const clamp=(v,min,max)=>Math.min(max,Math.max(min,Number(v)||0));
  for(const k of ['musicVolume','tickVolume','effects','capeStrength','eyeStrength'])prefs[k]=clamp(prefs[k],0,100);
  prefs.speed=clamp(prefs.speed,25,250);prefs.gestureInterval=clamp(prefs.gestureInterval,15,180);prefs.customFps=clamp(prefs.customFps,15,1000);
@@ -70,7 +71,7 @@
  // Native Sucrose file selection also accepts a user-provided original clip.
  function loadTick(){
   const generation=++tickGeneration;tickBuffers=[];tickAudio.forEach(a=>a.pause());
-  const original=prefs.tickFile===defaultTick;
+  const original=prefs.tickFile===legacyDefaultTick;
   const paths=['assets/ticks/'+encodeURIComponent(validMusic(prefs.tickFile)?prefs.tickFile:defaultTick)];
   if(original)paths.push('assets/clock-original-alt.wav');
   tickAudio=paths.map(src=>{const a=new Audio(src);a.preload='auto';return a;});

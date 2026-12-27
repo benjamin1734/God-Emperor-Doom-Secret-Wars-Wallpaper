@@ -1,9 +1,9 @@
-AVENGERS: SECRET WARS — GOD EMPEROR DOOM v2
+AVENGERS: SECRET WARS — GOD EMPEROR DOOM v3
 Yazar: Benjamin17
 This wallpaper was designed and developed by benjamin17 (https://www.portfolio.warext.com/).
 
 1. ZIP dosyasını çıkarmadan Sucrose Library ekranına sürükleyip bırakın.
-2. v2 sürümüne sağ tıklayıp Kullan'ı seçin. Eski sürümlerin etkin olmadığından emin olun.
+2. v3 sürümüne sağ tıklayıp Kullan'ı seçin. Eski sürümlerin etkin olmadığından emin olun.
 3. Sağ tıklayıp Özelleştir'i açın. Ayarlar masaüstünün üstünde gösterilmez.
 
 v1.8 — BAĞIMSIZ EL VE PELERİN ANİMASYONLARI
@@ -27,7 +27,7 @@ v1.4 — PERFORMANS VE PELERİN DÜZELTMESİ
 SES VE GERİ SAYIM
 - Sayaç: yukarıdan aşağı kayan rakamlar; 17 Aralık 2027 08:00 (UTC+03:00) veya ayarlanabilir 20:00.
 - Bilgisayar kapalıyken geçen süre yeniden açıldığında sistem saatinden hesaplanır.
-- Sayaç sesi: Avengers: Doomsday Steve Rogers teaser geri sayımından alınan iki kısa vuruş. Canlı yayındaki sesin birebir aynısı olduğu ayrıca doğrulanamadı.
+- Sayaç sesi: Kullanıcının sağladığı `iron-man-hammer-hit-sound.mp3` varsayılan kısa vuruş olarak kullanılır; başka sayaç sesleri Özelleştir menüsünden seçilebilir.
 - Müzik: Back In Black varsayılan seçili. Kullanıcının gönderdiği dört yeni şarkı eklendi; ilk paketteki Avengers Theme kaldırıldı. Müzik ve sayaç sesi ayrı ayarlanabilir.
 - Özelleştir > Müzik çalma modu: Tek şarkı (döngü) seçilen müziği tekrar eder. Sırayla çal (tüm şarkılar) seçilen parçadan başlayıp listedeki beş şarkıyı döngü halinde sırayla oynatır. Sıra: Back In Black, The Avengers, The End Of The World - Avengers Doomsday, Avengers Endgame - Final Battle, All Caps.
 - Eklenen özel bir dosya seçilirse, o oturumda sıraya da eklenir. WebView yerel klasörü otomatik taramaz; eklenen diğer şarkıları bir kez seçmek gerekir.
