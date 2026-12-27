@@ -1,4 +1,4 @@
-# Avengers: Secret Wars — God Emperor Doom (v1)
+# Avengers: Secret Wars — God Emperor Doom (v2)
 
 **Yazar:** This wallpaper was designed and developed by [benjamin17](https://www.portfolio.warext.com/).
 
@@ -91,6 +91,7 @@ Avengers Secret Wars Geri Sayım Sayacı — **Sucrose Wallpaper Engine** için 
 
 ## Sürüm Geçmişi
 
+- **v2:** Masaüstünde Ctrl+A ile WebView duvar kâğıdı içeriğinin seçilmesi engellendi.
 - **v1.9:** Yazar (`Benjamin17`) ve portföy bağlantısı bilgileri eklendi; `SucroseInfo.json` iletişim ve meta verileri güncellendi.
 - **v1.8:** Bağımsız el ve pelerin katmanları ayrıldı; 2.5D ayrı eklem parmak/yumruk animasyonları eklendi, durdur/devam et kare koruması sağlandı.
 - **v1.4:** Canvas/WebGL ve sürekli JS döngüsü kaldırıldı; saf donanım destekli compositor parçacıkları ve 4 seviyeli kesintisiz tek kaynaklı pelerin videolarına geçildi.
